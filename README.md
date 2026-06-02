@@ -1,5 +1,9 @@
 # 💫 About Me:
-👋 Hi,I am<br><br>Surya Balakrishnan Acharya<br>📊 Data Analyst | 🤖 Data Science Enthusiast | 📈 Business Intelligence Developer<br><br>📊 Passionate about transforming raw data into meaningful insights that drive smarter decisions.<br>💻 Skilled in Python, SQL, Excel, Power BI, Tableau, and analytics tools for data analysis and dashboard creation.<br>📈 Enjoy uncovering trends and turning complex data into clear, actionable insights.<br>🤖 Interested in Machine Learning, AI, Predictive Analytics, and advanced Data Science applications.<br>🧠 Focused on analytical thinking and solving problems through data-driven solutions.<br>✨ Believe that data tells stories, and meaningful insights create impactful decisions.
+👋 Hi,I am
+<h1 align="left">
+  <span style="color:blue;">Surya Balakrishnan Acharya</span>
+</h1>
+📊 Data Analyst | 🤖 Data Science Enthusiast | 📈 Business Intelligence Developer<br><br>📊 Passionate about transforming raw data into meaningful insights that drive smarter decisions.<br>💻 Skilled in Python, SQL, Excel, Power BI, Tableau, and analytics tools for data analysis and dashboard creation.<br>📈 Enjoy uncovering trends and turning complex data into clear, actionable insights.<br>🤖 Interested in Machine Learning, AI, Predictive Analytics, and advanced Data Science applications.<br>🧠 Focused on analytical thinking and solving problems through data-driven solutions.<br>✨ Believe that data tells stories, and meaningful insights create impactful decisions.
 
 
 ## 🌐 Socials:
